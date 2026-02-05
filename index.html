@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gatorade 5v5 Registration</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pano:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="headerfooter.css">
+  <link rel="stylesheet" href="step.css">
+
+  
+</head>
+<body>
+  
+  <!-- HEADER -->
+<header class="gatorade-header d-flex align-items-center justify-content-between px-4">
+  <!-- Left Logo -->
+  <div class="header-logo">
+  <img src="./asset/navbar/Group.svg" alt="Logo Shape" class="logo-shape">
+  <p class="logo-text gatorade-text">Gatorade</p>
+  <p class="logo-text fivev5-text">5v5</p>
+</div>
+
+
+  <!-- Center Title -->
+  <h6 class="header-title mb-0 text-white">WELCOME, LET’S REGISTER YOUR TEAM</h6>
+
+  <!-- Right Step Box -->
+  <div class="step-box">
+    STEP 1
+  </div>
+</header>
+
+  <div class="container my-4" >
+    <div class="form-frame">
+
+      <!-- Steps -->
+      <div class="steps-wrapper">
+        <a class="step active" data-step="1"><span class="step-inner">STEP 1</span></a>
+        <a class="step" data-step="2"><span class="step-inner">STEP 2</span></a>
+        <a class="step" data-step="3"><span class="step-inner">STEP 3</span></a>
+        <a class="step" data-step="4"><span class="step-inner">STEP 4</span></a>
+      </div>
+
+      <!-- Step 1 Content -->
+      <div class="step-content active" data-step="1">
+        <div class="row">
+          <div class="col-md-7 form-left d-flex align-items-start">
+            <div class="logo-wrapper">
+              <img src="./asset/Isolation_Mode.svg" alt="Left Side Image" class="logo-shape1">
+            </div>
+            <div class="form-content">
+              <h5>Select your role to begin registration:</h5>
+              <form>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="radio" name="role" id="roleCoach">
+                  <label class="form-check-label" for="roleCoach">Coach</label>
+                </div>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="radio" name="role" id="roleParent">
+                  <label class="form-check-label" for="roleParent">Parent or Legal Guardian</label>
+                </div>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="radio" name="role" id="rolePlayer">
+                  <label class="form-check-label" for="rolePlayer">Player</label>
+                </div>
+                <div class="mt-3 ">
+                  <button type="button" class="btn-next" onclick="nextStep(1)">
+                    <span class="btn-text">NEXT</span>
+                  </button>
+                </div>
+                <a href="#" class="rules-link">Gatorade 5v5 Tournament – General Rules</a>
+              </form>
+            </div>
+          </div>
+          <div class="col-md-5 mt-3 mt-md-0">
+            <div class="info-box">
+              <img src="./asset/frame 2.svg" alt="Coach Info" class="mb-3" style="max-width: 80%; margin: 45px 0px;">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2 Content -->
+      <div class="step-content" data-step="2">
+        <div class="form-frame-2">
+  <div class="row-2">
+    <!-- LEFT SIDE IMAGE -->
+    <div class="col-md-4-2">
+      <img src="./asset/step2/Vector (2).svg" alt="Step 2 Illustration" class="left-image-2">
+    </div>
+
+    <!-- RIGHT SIDE FORM -->
+    <div class="col-md-8-2 form-content-2">
+      <h5>Coach, please complete the form below to get started:</h5>
+
+      <form class="form-2">
+        <div class="row-2">
+          <div class="col-2">
+            <label>First Name*</label>
+            <input type="text">
+          </div>
+          <div class="col-2">
+            <label>Middle Name</label>
+            <input type="text">
+          </div>
+          <div class="col-2">
+            <label>Last Name*</label>
+            <input type="text">
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="col-2">
+            <label>Date of Birth*</label>
+            <input type="date">
+          </div>
+          <div class="col-2">
+            <label>Phone Number*</label>
+            <input type="tel">
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="col-2">
+            <label>Address Line 1*</label>
+            <input type="text">
+          </div>
+          <div class="col-2">
+            <label>Address Line 2</label>
+            <input type="text">
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="col-2">
+            <label>City*</label>
+            <input type="text">
+          </div>
+          <div class="col-2">
+            <label>State*</label>
+            <select>
+              <option>Alabama</option>
+              <option>Alaska</option>
+              <option>Arizona</option>
+              <option>Arkansas</option>
+              <option>California</option>
+            </select>
+          </div>
+          <div class="col-2">
+            <label>ZIP / Postal Code*</label>
+            <input type="text">
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="col-2">
+            <label>E-mail*</label>
+            <input type="email">
+          </div>
+          <div class="col-2">
+            <label>Password*</label>
+            <input type="password">
+          </div>
+          <div class="col-2">
+            <label>Retype Password*</label>
+            <input type="password">
+          </div>
+        </div>
+
+        <div class="activation-area-2">
+          <div class="col-2">
+            <label>Insert Activation Code*</label>
+            <input type="text">
+          </div>
+          <div>
+            <p class="btn-textout-2">Activation code</p>
+            <button type="button" class="btn-next-2a" ><span class="btn-text-2">SEND CODE</span></button>
+            <button type="button" class="btn-next-2b"><span class="btn-text-2">ACTIVATE</span></button>
+          </div>
+        </div>
+
+        <p class="resend-2">Resend code: 45s</p>
+
+        <div>
+            <button type="button" class="btn-next-2c" onclick="nextStep(2)">
+            <span class="btn-text-2">NEXT</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+    </div>
+  
+     <!-- Step 3 Content -->
+      <div class="step-content" data-step="3">
+        <div class="step3-row">
+          <!-- LEFT IMAGE -->
+          <div class="step3-col-md-4">
+            <img src="./asset/step2/step3.svg" alt="Step 3 Illustration" class="left-image" style="    margin: 122px 0px 0 42px;
+    width: 54%;">
+          </div>
+
+          <!-- FORM CONTENT -->
+          <div class="step3-col-md-8 step3-form-content">
+            <h2>Great job, <span>Coach John!</span> Now let's add your team members:</h2>
+            <p class="sub">If you don't have the full roster yet, you can update it later in your team dashboard.</p>
+
+            <div class="step3-section-title">Team Information</div>
+            <div class="step3-row-fields">
+              <div class="step3-col">
+                <label>Team Name*</label>
+                <input type="text">
+              </div>
+              <div class="step3-col">
+                <label>Regional Qualifier City</label>
+                <select>
+                  <option>Los Angeles</option>
+                  <option>Chicago</option>
+                  <option>New York</option>
+                </select>
+              </div>
+              <div class="step3-col">
+                <label>Select Your Division</label>
+                <div style="display: flex; gap: 18px; align-items: center;">
+                  <label style="margin-bottom: 0;"><input type="radio" name="division"> Boys</label>
+                  <label style="margin-bottom: 0;"><input type="radio" name="division"> Girls</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="step3-section-title">Team Roster</div>
+
+            <!-- Athlete blocks -->
+            <div class="step3-athlete-block">
+              <div class="step3-athlete-number"><img src="./asset/step2/1.svg" alt=""></div>
+              <div class="step3-athlete-fields">
+                <label class="step3-athlete">Athlete</label>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>Middle Name</label><input type="text"></div>
+                  <div class="step3-col"><label>Last Name*</label><input type="text"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Date of Birth</label><input type="date"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Parent/Guardian First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Repeat Athlete Blocks (2–8) -->
+            <div class="step3-athlete-block">
+              <div class="step3-athlete-number"><img src="./asset/step2/2.svg" alt=""></div>
+              <div class="step3-athlete-fields">
+                <label class="step3-athlete">Athlete</label>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>Middle Name</label><input type="text"></div>
+                  <div class="step3-col"><label>Last Name*</label><input type="text"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Date of Birth</label><input type="date"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Parent/Guardian First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step3-athlete-block">
+              <div class="step3-athlete-number"><img src="./asset/step2/3.svg" alt=""></div>
+              <div class="step3-athlete-fields">
+                <label class="step3-athlete">Athlete</label>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>Middle Name</label><input type="text"></div>
+                  <div class="step3-col"><label>Last Name*</label><input type="text"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Date of Birth</label><input type="date"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Parent/Guardian First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step3-athlete-block">
+              <div class="step3-athlete-number"><img src="./asset/step2/4.svg" alt=""></div>
+              <div class="step3-athlete-fields">
+                <label class="step3-athlete">Athlete</label>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>Middle Name</label><input type="text"></div>
+                  <div class="step3-col"><label>Last Name*</label><input type="text"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Date of Birth</label><input type="date"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Parent/Guardian First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step3-athlete-block">
+              <div class="step3-athlete-number"><img src="./asset/step2/5.svg" alt=""></div>
+              <div class="step3-athlete-fields">
+                <label class="step3-athlete">Athlete</label>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>Middle Name</label><input type="text"></div>
+                  <div class="step3-col"><label>Last Name*</label><input type="text"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Date of Birth</label><input type="date"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Parent/Guardian First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step3-athlete-block">
+              <div class="step3-athlete-number"><img src="./asset/step2/6.svg" alt=""></div>
+              <div class="step3-athlete-fields">
+                <label class="step3-athlete">Athlete</label>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>Middle Name</label><input type="text"></div>
+                  <div class="step3-col"><label>Last Name*</label><input type="text"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Date of Birth</label><input type="date"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Parent/Guardian First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step3-section-title">Reserve Athletes</div>
+            <p class="step3-reserve-note">You may list up to 2 additional athletes who are not part of your official roster. These athletes can only step in if a rostered player is unable to participate on tournament day.</p>
+
+            <div class="step3-athlete-block">
+              <div class="step3-athlete-number"><img src="./asset/step2/7.svg" alt=""></div>
+              <div class="step3-athlete-fields">
+                <label class="step3-athlete">Athlete</label>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>Middle Name</label><input type="text"></div>
+                  <div class="step3-col"><label>Last Name*</label><input type="text"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Date of Birth</label><input type="date"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Parent/Guardian First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step3-athlete-block">
+              <div class="step3-athlete-number"><img src="./asset/step2/8.svg" alt=""></div>
+              <div class="step3-athlete-fields">
+                <label class="step3-athlete">Athlete</label>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>Middle Name</label><input type="text"></div>
+                  <div class="step3-col"><label>Last Name*</label><input type="text"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Date of Birth</label><input type="date"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                </div>
+                <div class="step3-row-fields">
+                  <div class="step3-col"><label>Parent/Guardian First Name*</label><input type="text"></div>
+                  <div class="step3-col"><label>E-mail*</label><input type="email"></div>
+                  <div class="step3-col"><label>Phone Number</label><input type="tel"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="step3-form-buttons">
+              <button class="step3-btn step3-btn-light" onclick="previousStep(3)"><span>PREVIOUS</span></button>
+              <button class="step3-btn step3-btn-grey"><span>SAVE AND EXIT</span></button>
+              <button class="step3-btn step3-btn-orange" onclick="nextStep(3)"><span>NEXT</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <!-- Step 4 Content -->
+     <div class="step-content" data-step="4">
+  <div class="form-step4-frame">
+<div class="container">
+  <div class="row">
+    <div class="col-2">
+       <div class="form-step4-number ">
+      <img src="./asset/step2/step4.svg" alt="Step 4">
+    </div>
+    </div>
+    <div class="col-10">
+         <div class="form-step4-container">
+      <h5>Athlete’s documentation upload:</h5>
+
+      <div class="form-step4-upload">
+        <div class="form-step4-options">
+          <label><input type="radio" name="doc4" checked> Passport or the application receipt*</label>
+          <label><input type="radio" name="doc4"> Profile photo</label>
+        </div>
+
+        <div class="form-step4-uploadbox">
+          <i class="fa-solid fa-cloud-arrow-up" style="color:#fa5000;"></i>
+          <p>Drag and Drop here<br>or</p>
+          <button class="form-step4-btn">SELECT FILE</button>
+        </div>
+      </div>
+
+      <div class="form-step4-consent">
+        <h6>Required Consents*</h6>
+        <p>
+          I, {coach-first-name}{coach-last-name} have read, completed and electronically signed the following documents:
+        </p>
+        <p>
+          <input type="checkbox" checked> The 
+          <a href="#">Gatorade 5V5 Tournament Waiver</a> - CLICK TO PROCEED* 
+          <i class="fa-solid fa-arrow-up-right-from-square" style="color:#fa5000;"></i>
+        </p>
+        <p>
+          <input type="checkbox" checked> The 
+          <a href="#">Gatorade 5V5 Tournament Code of Conduct</a> - CLICK TO PROCEED*  
+          <i class="fa-solid fa-arrow-up-right-from-square" style="color:#fa5000;"></i>
+        </p>
+      </div>
+
+      <div class="form-step4-consent">
+        <h6>Marketing Consents*</h6>
+        <p>
+          <input type="checkbox" checked> By checking this box, you are opting in to receive additional emails with product information, news, and special offers from Gatorade and other PepsiCo brands. Please see our 
+          <a href="#">Privacy Policy</a>, <a href="#">Terms of Use</a>, and <a href="#">About our Ads</a> for details.
+        </p>
+        <p>
+          <input type="checkbox" checked> By checking this box, you consent to receive recurring texts (including automated texts) from and on behalf of Gatorade and PepsiCo brands with product info, news, and offers to the phone number you entered above. Text STOP to opt-out at any time. Subject to 
+          <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>.
+        </p>
+      </div>
+
+      <div class="form-step4-buttons">
+        <button type="button" class="form-step4-prev" onclick="previousStep(4)">PREVIOUS</button>
+        <button type="button" class="form-step4-finish">FINISH</button>
+      </div>
+
+    </div>
+    </div>
+  </div>
+</div>
+    <!-- Step Number -->
+   
+
+    <!-- Form Content -->
+ 
+  </div>
+      </div>
+</div>
+  <footer class="footer-section  ">
+  <div class="container  py-1 position-relative form-frame mb-3">
+    <!-- Title -->
+    <h3 class="text-center fw-bold mb-4 footer-title">GATORADE 5V5 TOURNAMENT</h3>
+    
+    <div class="row justify-content-center align-items-center">
+      <!-- Left Image -->
+      <div class="col-md-1 d-none d-md-block">
+        <img src="./asset/footer/Frame 6.svg" alt="" class="footer-img-left img-fluid">
+      </div>
+
+      <!-- Player Image -->
+      <div class=" text-center mb-4 mb-md-0">
+        <img src="./asset/footer/boy2 1.svg" alt="Football Player" class="footer-player img-fluid">
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-7 d-flex justify-content-around flex-wrap footer-links">
+        <ul class="list-unstyled ">
+          <li><a href="#">About Gatorade 5v5</a></li>
+          <li><a href="#">Regional Qualifiers Schedule</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Tournament Rules</a></li>
+          <li><a href="#">Code of Conduct</a></li>
+        </ul>
+
+        <ul class="list-unstyled ">
+          <li><a href="#">Press Inquiries</a></li>
+          <li><a href="#">Privacy Notice</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Team’s support</a></li>
+          <li><a href="#">Athlete and Coach Waivers</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center small mt-4 footer-copy">
+      © 2025 Stokely-Van Camp, Inc. All Rights Reserved.
+    </div>
+
+    <!-- Right Logo -->
+    <div class="position-absolute footer-logo">
+      <img src="./asset/footer/5v5-logo2 2.svg" alt="Logo">
+    </div>
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Function to update the step box in header
+      function updateStepBox(stepNumber) {
+        document.querySelector('.step-box').textContent = `STEP ${stepNumber}`;
+      }
+
+      // Function to update the active step
+      function updateActiveStep(stepNumber) {
+        // Update step box in header
+        updateStepBox(stepNumber);
+        
+        // Update step indicators
+        document.querySelectorAll('.step').forEach(step => {
+          if(parseInt(step.dataset.step) === stepNumber) {
+            step.classList.add('active');
+          } else {
+            step.classList.remove('active');
+          }
+        });
+        
+        // Update step content visibility
+        document.querySelectorAll('.step-content').forEach(content => {
+          if(parseInt(content.dataset.step) === stepNumber) {
+            content.classList.add('active');
+          } else {
+            content.classList.remove('active');
+          }
+        });
+      }
+
+      // Function to go to next step
+      window.nextStep = function(currentStep) {
+        if (currentStep < 4) {
+          updateActiveStep(currentStep + 1);
+        }
+      };
+
+      // Function to go to previous step
+      window.previousStep = function(currentStep) {
+        if (currentStep > 1) {
+          updateActiveStep(currentStep - 1);
+        }
+      };
+
+      // Add click event listeners to step indicators
+      document.querySelectorAll('.step').forEach(step => {
+        step.addEventListener('click', function() {
+          const stepNumber = parseInt(this.dataset.step);
+          updateActiveStep(stepNumber);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
